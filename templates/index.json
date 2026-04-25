@@ -1,0 +1,22 @@
+{
+  "BS-01": {
+    "image": "images/BS-01.jpeg",
+    "features": []
+  },
+  "BS-02": {
+    "image": "images/BS-02.jpeg",
+    "features": []
+  },
+  "BS-03": {
+    "image": "images/BS-03.jpg",
+    "features": []
+  },
+  "PS-01": {
+    "image": "images/PS-01.jpeg",
+    "features": []
+  },
+  "PS-03": {
+    "image": "images/PS-03.jpeg",
+    "features": []
+  }
+}
